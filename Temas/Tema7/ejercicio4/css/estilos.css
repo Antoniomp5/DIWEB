@@ -20,14 +20,14 @@ p.destacado {
 
 /* 
 1. ¿Qué color tendrá el texto?
-Tendrá un color azul, por defecto
+Tendrá un color azul, por defecto, en función del div puede tener otro color. En este caso es rojo.
 2. ¿Qué selector tiene mayor especificidad?
-El selctor .mensaje.destacado y p.destacado, ya que son demasiado especificos.
+El selctor #principal.p y p.destacado, ya que son demasiado especificos.
 3. ¿Qué ocurriría si eliminamos el selector #principal p?
-Pues que los textos en rojo pasan a ser azules o naranjas si son destacados
+Pues que los textos en rojo pasan a ser azules u otros colores en función de los selectores
 4. ¿Qué sucedería si añadimos otra regla .mensaje.destacado al final?
-Afectará a todas las etiquetas con .mensaje.destacado
+Afectará a todas las etiquetas con .mensaje.destacado, poniendo otro color. 
 5. ¿Qué buenas prácticas aplicarías para evitar este tipo de conflictos? 
-Para evitarlos, en class="", pondría las especificación de cada estilo
+Para evitarlos, en class="", pondría las especificación de cada estilo y nombrandolos de otras formas
 */
 
